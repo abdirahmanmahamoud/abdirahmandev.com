@@ -86,7 +86,9 @@ const Hore = () => {
           </div>
           <div className="flex items-center space-x-2 font-mono text-[15px] tracking-tight">
             <span>{formattedTime}</span>
-            <span>// {timeDifference}</span>
+            <span className="text-accent-foreground/65">
+              // {timeDifference}
+            </span>
           </div>
         </div>
 
