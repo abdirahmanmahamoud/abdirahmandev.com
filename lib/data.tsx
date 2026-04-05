@@ -1,3 +1,26 @@
+import {
+  FaGit,
+  FaJs,
+  FaNodeJs,
+  FaPhp,
+  FaPython,
+  FaReact,
+  FaWordpress,
+} from "react-icons/fa6"
+import { BsTypescript } from "react-icons/bs"
+import { RiNextjsFill, RiTailwindCssFill } from "react-icons/ri"
+import {
+  SiMongodb,
+  SiMysql,
+  SiPostgresql,
+  SiPrisma,
+  SiReactrouter,
+  SiRedux,
+  SiShadcnui,
+} from "react-icons/si"
+import { DiIllustrator, DiPhotoshop } from "react-icons/di"
+import { TbBrandAdobePremier } from "react-icons/tb"
+
 export const data = {
   name: "Abdirahman Mohamoud",
   title:
@@ -13,4 +36,86 @@ export const data = {
   timezone: "Africa/Mogadishu",
   about:
     "Web developer and graphic designer with 8+ years of experience in creating and maintaining visually appealing and user-friendly websites and digital media. Proven ability to work independently and as part of a team to deliver projects on time  Expertise in a variety of web development and design tools and technologies, including JavaScript, React, node, php, typescript adobe creative cloud, and WordPress",
+  stack: [
+    {
+      name: "JavaScript",
+      icon: FaJs,
+    },
+    {
+      name: "TypeScript",
+      icon: BsTypescript,
+    },
+    {
+      name: "Reactjs",
+      icon: FaReact,
+    },
+    {
+      name: "Nodejs",
+      icon: FaNodeJs,
+    },
+    {
+      name: "Git",
+      icon: FaGit,
+    },
+    {
+      name: "PHP",
+      icon: FaPhp,
+    },
+    {
+      name: "Nextjs",
+      icon: RiNextjsFill,
+    },
+    {
+      name: "Python",
+      icon: FaPython,
+    },
+    {
+      name: "WordPress",
+      icon: FaWordpress,
+    },
+    {
+      name: "Tailwindcss",
+      icon: RiTailwindCssFill,
+    },
+    {
+      name: "shadcn/ui",
+      icon: SiShadcnui,
+    },
+    {
+      name: "Prisma",
+      icon: SiPrisma,
+    },
+    {
+      name: "PostgreSQL",
+      icon: SiPostgresql,
+    },
+    {
+      name: "MySQL",
+      icon: SiMysql,
+    },
+    {
+      name: "MongoDB",
+      icon: SiMongodb,
+    },
+    {
+      name: "Redux",
+      icon: SiRedux,
+    },
+    {
+      name: "React Router",
+      icon: SiReactrouter,
+    },
+    {
+      name: "Adobe Photoshop",
+      icon: DiPhotoshop,
+    },
+    {
+      name: "Adobe Illustrator",
+      icon: DiIllustrator,
+    },
+    {
+      name: "Adobe Premiere Pro",
+      icon: TbBrandAdobePremier,
+    },
+  ],
 }
