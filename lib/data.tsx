@@ -11,4 +11,6 @@ export const data = {
   website: "abdirahmandev.com",
   pronouns: "he/him",
   timezone: "Africa/Mogadishu",
+  about:
+    "Web developer and graphic designer with 8+ years of experience in creating and maintaining visually appealing and user-friendly websites and digital media. Proven ability to work independently and as part of a team to deliver projects on time  Expertise in a variety of web development and design tools and technologies, including JavaScript, React, node, php, typescript adobe creative cloud, and WordPress",
 }
