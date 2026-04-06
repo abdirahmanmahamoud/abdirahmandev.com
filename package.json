@@ -1,8 +1,19 @@
 {
-  "name": "abdirahmandev",
+  "name": "abdirahmandev.com",
   "version": "0.0.1",
   "type": "module",
   "private": true,
+  "description": "portfolio Web development, Graphic design and Content creation",
+  "homepage": "https://abdirahmandev.com",
+  "license": "MIT",
+  "author": {
+    "name": "Abdirahman Mohamoud",
+    "email": "me@abdirahmandev.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abdirahmanmahamoud/abdirahmandev.com"
+  },
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
