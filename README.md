@@ -56,7 +56,7 @@ pnpm run build
 pnpm run start
 ```
 
-## ⚙️ Customization
+## Customization
 
 Most of the portfolio's content (name, title, projects, stack, and social links) is managed in a single file:
 
