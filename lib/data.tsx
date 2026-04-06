@@ -136,4 +136,80 @@ export const data = {
       github: "",
     },
   ],
+  youtube: [
+    {
+      title:
+        "TimeFlow Project Tutorial nextjs prisma postgresql authverse and batter auth demo 2026",
+      url: "https://youtu.be/nt9AZIeSlYs?si=oDmxirGG41uDpG2h",
+      thumbnail: "https://img.youtube.com/vi/nt9AZIeSlYs/hqdefault.jpg",
+      time: "9:14",
+      channel: {
+        name: "Macruuf Tech",
+        image:
+          "https://yt3.googleusercontent.com/UoBbY-2zZULOHXUTnMOR76fDSTr-XDLtznLVdRQtdH0aImSic9D1c0fURm7LbQk09vbADX5lbHE=s120-c-k-c0x00ffffff-no-rj",
+        url: "https://www.youtube.com/@MacruufTech",
+      },
+    },
+    {
+      title:
+        "Sidee loo isticmaalo authverse nextjs beeter auth and prisma 2026",
+      url: "https://youtu.be/wCmKd9In8LE?si=TAui4q6XYDLg8C_v",
+      thumbnail: "https://img.youtube.com/vi/wCmKd9In8LE/hqdefault.jpg",
+      time: "24:10",
+      channel: {
+        name: "Macruuf Tech",
+        image:
+          "https://yt3.googleusercontent.com/UoBbY-2zZULOHXUTnMOR76fDSTr-XDLtznLVdRQtdH0aImSic9D1c0fURm7LbQk09vbADX5lbHE=s120-c-k-c0x00ffffff-no-rj",
+        url: "https://www.youtube.com/@MacruufTech",
+      },
+    },
+    {
+      title: "Shadcn UI Update Weyn Maxaa Is Bedelay Sida Loo Isticmaalo 2025",
+      url: "https://youtu.be/RUcw_GdFCHw?si=em8C4vCZ6JU9RjH-",
+      thumbnail: "https://img.youtube.com/vi/RUcw_GdFCHw/hqdefault.jpg",
+      time: "7:09",
+      channel: {
+        name: "Macruuf Tech",
+        image:
+          "https://yt3.googleusercontent.com/UoBbY-2zZULOHXUTnMOR76fDSTr-XDLtznLVdRQtdH0aImSic9D1c0fURm7LbQk09vbADX5lbHE=s120-c-k-c0x00ffffff-no-rj",
+        url: "https://www.youtube.com/@MacruufTech",
+      },
+    },
+    {
+      title: "Responsive Portfolio Website Html css & javascript Hordhac 2025",
+      url: "https://youtu.be/MW2dh7ssieU?si=ptThrHCCqcuHdO85",
+      thumbnail: "https://img.youtube.com/vi/MW2dh7ssieU/hqdefault.jpg",
+      time: "5:36",
+      channel: {
+        name: "Macruuf Tech",
+        image:
+          "https://yt3.googleusercontent.com/UoBbY-2zZULOHXUTnMOR76fDSTr-XDLtznLVdRQtdH0aImSic9D1c0fURm7LbQk09vbADX5lbHE=s120-c-k-c0x00ffffff-no-rj",
+        url: "https://www.youtube.com/@MacruufTech",
+      },
+    },
+    {
+      title: "Laba Koors oo Cusub oo Kusoo Biiray Websaytka Macruuf Tech 2025",
+      url: "https://youtu.be/CYhxDZBz9qc?si=nPyhz7Ft9LlfEmzn",
+      thumbnail: "https://img.youtube.com/vi/CYhxDZBz9qc/hqdefault.jpg",
+      time: "3:59",
+      channel: {
+        name: "Macruuf Tech",
+        image:
+          "https://yt3.googleusercontent.com/UoBbY-2zZULOHXUTnMOR76fDSTr-XDLtznLVdRQtdH0aImSic9D1c0fURm7LbQk09vbADX5lbHE=s120-c-k-c0x00ffffff-no-rj",
+        url: "https://www.youtube.com/@MacruufTech",
+      },
+    },
+    {
+      title: "Course cusub Adobe Photoshop Beginner to Advance course 2024",
+      url: "https://youtu.be/4pOLe0o1B4Y?si=QqBafvxeahiyNkE9",
+      thumbnail: "https://img.youtube.com/vi/4pOLe0o1B4Y/hqdefault.jpg",
+      time: "5:42",
+      channel: {
+        name: "Macruuf Tech",
+        image:
+          "https://yt3.googleusercontent.com/UoBbY-2zZULOHXUTnMOR76fDSTr-XDLtznLVdRQtdH0aImSic9D1c0fURm7LbQk09vbADX5lbHE=s120-c-k-c0x00ffffff-no-rj",
+        url: "https://www.youtube.com/@MacruufTech",
+      },
+    },
+  ],
 }
