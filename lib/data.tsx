@@ -1,11 +1,18 @@
 import {
+  FaDiscord,
   FaGit,
+  FaGithub,
+  FaInstagram,
   FaJs,
+  FaLinkedin,
   FaNodeJs,
   FaPhp,
   FaPython,
   FaReact,
+  FaTiktok,
   FaWordpress,
+  FaXTwitter,
+  FaYoutube,
 } from "react-icons/fa6"
 import { BsTypescript } from "react-icons/bs"
 import { RiNextjsFill, RiTailwindCssFill } from "react-icons/ri"
@@ -36,6 +43,43 @@ export const data = {
   timezone: "Africa/Mogadishu",
   about:
     "Web developer and graphic designer with 8+ years of experience in creating and maintaining visually appealing and user-friendly websites and digital media. Proven ability to work independently and as part of a team to deliver projects on time  Expertise in a variety of web development and design tools and technologies, including JavaScript, React, node, php, typescript adobe creative cloud, and WordPress",
+  socials: [
+    {
+      name: "GitHub",
+      icon: FaGithub,
+      url: "https://github.com/abdirahmanmahamoud",
+    },
+    {
+      name: "X",
+      icon: FaXTwitter,
+      url: "https://x.com/abdumahamoud",
+    },
+    {
+      name: "Instagram",
+      icon: FaInstagram,
+      url: "https://www.instagram.com/abdirahman_mohamoud1/",
+    },
+    {
+      name: "Tiktok",
+      icon: FaTiktok,
+      url: "https://www.tiktok.com/@abbdirahmanmohamoud",
+    },
+    {
+      name: "Youtube",
+      icon: FaYoutube,
+      url: "https://www.youtube.com/@MacruufTech",
+    },
+    {
+      name: "LinkedIn",
+      icon: FaLinkedin,
+      url: "https://www.linkedin.com/in/abdirahmanmohamoud",
+    },
+    {
+      name: "Discord",
+      icon: FaDiscord,
+      url: "https://discord.gg/abdirahman_mahamoud",
+    },
+  ],
   stack: [
     {
       name: "JavaScript",
