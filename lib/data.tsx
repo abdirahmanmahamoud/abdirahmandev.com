@@ -118,4 +118,22 @@ export const data = {
       icon: TbBrandAdobePremier,
     },
   ],
+  projects: [
+    {
+      name: "Authverse",
+      description:
+        "Authverse is a modern CLI tool that generates complete authentication systems with OAuth, Prisma, Drizzle, and Better Auth, including ready-to-use Shadcn/ui interfaces for rapid development.",
+      image: "/authverse.png",
+      url: "https://authverse.dev",
+      github: "https://github.com/abdirahmanmahamoud/authverse",
+    },
+    {
+      name: "Macruuf Tech",
+      description:
+        "Macruuf Tech is a modern e-learning platform offering high-quality courses in web development, graphic design, and digital skills, designed to help learners quickly gain practical, real-world expertise.",
+      image: "/macruuftech.png",
+      url: "https://macruuftech.com",
+      github: "",
+    },
+  ],
 }
