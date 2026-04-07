@@ -16,13 +16,13 @@ const CreateVideo = () => {
             className="w-full shadow-lg hover:shadow-sm dark:shadow-zinc-200/5"
             key={index}
           >
-            <div className="relative h-[250px] w-full">
+            <div className="relative h-[240px] w-full">
               <Link href={video.url}>
                 <Image
                   src={video.thumbnail}
                   alt={video.title}
                   fill
-                  className="object-cover"
+                  className="h-full w-full object-cover"
                 />
               </Link>
               <div className="absolute right-2 bottom-2">
